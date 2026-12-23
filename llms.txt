@@ -6,7 +6,7 @@ SeekerClaw is a native Android app (Solana Seeker-optimized, runs on any Android
 
 - Operating system: Android 14+ (made for Solana Seeker; works on any Android phone)
 - Get it: Google Play, the Solana dApp Store, or the APK from GitHub Releases
-- AI providers: Claude (Anthropic), OpenAI (GPT-5.6, GPT-6 Astra), xAI Grok, 100+ models via OpenRouter, or any OpenAI-compatible gateway. Bring your own API key, or use a Claude, ChatGPT or Grok subscription; credentials are stored on the device
+- AI providers: Claude (Anthropic), OpenAI (GPT-6.2 Sol, GPT-6.3 Astra), xAI Grok, 100+ models via OpenRouter, or any OpenAI-compatible gateway. Bring your own API key, or use a Claude, ChatGPT or Grok subscription; credentials are stored on the device
 - Chat interfaces: Telegram and Discord (user provides their own bot token)
 - Phone powers: GPS, camera, contacts, apps, clipboard, text-to-speech, plus texts and calls the user confirms before they go out
 - Web: search, page reading, research, news, weather, crypto prices
