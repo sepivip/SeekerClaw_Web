@@ -549,6 +549,44 @@ img {
   letter-spacing: -0.01em;
 }
 
+/* ElevenLabs Grants: the logo is a wide wordmark, so the label sits
+   above it instead of beside a square mark like the other badges. */
+.grant-badge {
+  display: inline-flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 6px;
+  padding: 9px 18px;
+  min-height: 56px;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  text-decoration: none;
+  transition: border-color 0.2s, transform 0.2s var(--ease-out);
+}
+
+.grant-badge:hover {
+  border-color: rgba(255, 255, 255, 0.35);
+  transform: translateY(-2px);
+}
+
+.grant-badge__label {
+  font-family: var(--font-mono);
+  font-size: 0.6rem;
+  font-weight: 500;
+  letter-spacing: 0.14em;
+  line-height: 1.05;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.grant-badge__logo {
+  display: block;
+  width: 200px;
+  height: auto;
+}
+
 /* Device — real Seeker phone image with terminal overlay */
 .hero__visual {
   display: flex;
