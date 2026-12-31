@@ -91,7 +91,7 @@ window.SITE_CONFIG = {
       {
         emoji: '\uD83D\uDCF1',
         title: 'Full phone powers',
-        desc: 'GPS, camera, contacts, apps, clipboard, text-to-speech, plus texts and calls you confirm before they go out.',
+        desc: 'GPS, camera, contacts, apps, clipboard, text-to-speech, plus text and call drafts you send yourself.',
       },
       {
         emoji: '\uD83C\uDF10',
@@ -209,7 +209,7 @@ window.SITE_CONFIG = {
         label: 'Shipped ✅',
         items: [
           'Persistent memory with ranked search',
-          'Android device bridge (GPS, camera, apps, contacts, SMS and calls you confirm)',
+          'Android device bridge (GPS, camera, apps, contacts, text and call drafts you send)',
           'Solana wallet (balance, send, swap, DCA)',
           'Telegram with reactions, file sharing, and AI vision',
           '64 built-in tools with analytics',
